@@ -1,0 +1,4 @@
+README.md
+ai-workspace/task-20260313-171412/task.json
+ai-workspace/task-20260313-171412/summary.md
+ai-workspace/task-20260313-171412/changed-files.txt
